@@ -1,4 +1,4 @@
-# profile
+# Profiler
 
 A small Linux tool for profiling C programs with perf and Valgrind Cachegrind. It reports cycles, cache misses and branch mispredictions, with optional source-line annotations.
 
